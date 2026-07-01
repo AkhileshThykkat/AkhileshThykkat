@@ -2,7 +2,7 @@
 
 Backend engineer. Mostly Go and Python, some JavaScript. I build APIs and keep the infra around them simple.
 
-### Skills
+### Skills & Tools
 
 - **Languages**: Python, JavaScript, Go
 - **Backend**: FastAPI, Django, Express.js
